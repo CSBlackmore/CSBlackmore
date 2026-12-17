@@ -4,7 +4,7 @@
 
 <div align="center">
 
-📍 Cúcuta, Colombia · Open to remote work · 🗣️ English / Spanish
+📍 Cúcuta, Colombia · Open to remote work · 🗣️ English / Spanish / French
 
 </div>
 
