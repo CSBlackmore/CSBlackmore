@@ -65,6 +65,6 @@ A web application to track student progress, flag retention risks and manage cla
 
 ## 📫 Contact
 
-📧 camiloserrano299@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/serranocamilo)
+📧 [email](camiloserrano299@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/serranocamilo)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1e40af,100:2a7ea8&height=100&section=footer" alt="" />
